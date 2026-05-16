@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">PIAO</string>
+    <string name="title_activity_teste">Teste</string>
+    <string name="title_activity_login">Login</string>
+
+    <string name="charada">\?</string>
+    <string name="ajuda">
+        Bem-vindo ao PIAO
+        Ponto Inteligente e Acessível de Ônibus
+        - Através do Mapa, você poderá descobrir sua localização;
+        - Consultando Linhas, você conhecerá todas as linhas de ônibus que transitam pela cidade;
+        — Toque em uma Linha para abrir seu Itinerário, mantenha pressionado para Favoritá-la.
+        — Na Lista de Itinerário, pressiona o botão para acessar à visualização desta Rota no Mapa!
+        - Verifique suas Informações na tela de Perfil.
+    </string>
+
+    <string name="action_settings">Não clique aqui</string>
+    <string name="navigation_drawer_open">Abrir navegação</string>
+    <string name="navigation_drawer_close">Fechar navegação</string>
+    <!--    Permissões    -->
+    <string name="permission_rationale_location">Acesso ao serviço de localização é preciso para mostrar o recurso \'minha localização\', que mostra a sua localização atual no mapa.</string>
+    <string name="location_permission_denied">Permissão de localização necessária para habilitar a camada \'minha localização\'.
+        Por favor, tente novamente e dê acesso para usar a localização.\nSe a permissão já foi negada permanentemente, ela pode ser habilitada em Configurações do Sistema &gt; Aplicativos &gt; \'Google Maps API Demos\'.</string>
+    <string name="permission_required_toast">Permissão de localização necessária para esta ação.</string>
+    <string name="slogan">Veja como é fácil pegar ônibus</string>
+    <string name="semLinhas">Você ainda não possui linhas favoritas.</string>
+</resources>

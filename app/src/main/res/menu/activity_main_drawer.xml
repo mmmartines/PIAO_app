@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/mapa"
+            android:icon="@android:drawable/ic_menu_mapmode"
+            android:title="Mapa" />
+        <item
+            android:id="@+id/perfil"
+            android:icon="@mipmap/ic_assignment_ind_white_48dp"
+            android:title="Perfil" />
+        <item
+            android:id="@+id/linhas"
+            android:icon="@mipmap/ic_directions_bus_white_48dp"
+            android:title="Listar Linhas" />
+        <item
+            android:id="@+id/linhasFav"
+            android:icon="@android:drawable/star_big_off"
+            android:title="Linhas Favoritas" />
+
+        <item
+            android:id="@+id/info"
+            android:icon="@android:drawable/ic_dialog_info"
+            android:title="Informações" />
+    </group>
+
+    <item android:title="Configurações">
+        <menu>
+            <item
+                android:id="@+id/mudo"
+                android:icon="@android:drawable/ic_lock_silent_mode_off"
+                android:title="Desativar áudio" />
+
+            <item
+                android:id="@+id/sair"
+                android:icon="@android:drawable/ic_lock_power_off"
+                android:title="SAIR" />
+
+        </menu>
+    </item>
+
+</menu>
